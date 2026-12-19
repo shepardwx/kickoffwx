@@ -538,5 +538,126 @@
     }
    }
   ]
+ },
+ {
+  "id": "401873125",
+  "name": "SEA @ PHI",
+  "away": "SEA",
+  "home": "PHI",
+  "week": 15,
+  "kickoff": "2026-12-19T22:00:00+00:00",
+  "venue": "Lincoln Financial Field",
+  "city": "Philadelphia, PA",
+  "lat": 39.9008,
+  "lon": -75.1675,
+  "roof": "open",
+  "tz": "America/New_York",
+  "status": "forecast",
+  "message": "",
+  "cycle": {
+   "init": "2026-12-19T18:00:00+00:00",
+   "final": true,
+   "last_allowed": "2026-12-19T18:00:00+00:00"
+  },
+  "frames": [
+   {
+    "fhr": 2,
+    "valid": "2026-12-19T20:00:00+00:00",
+    "label": "Kickoff \u22122:00",
+    "image": "games/401873125/f002.gif",
+    "at_stadium": {
+     "temp_f": 40,
+     "wind_mph": 6,
+     "wind_dir": "NW",
+     "gust_mph": 11,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 3,
+    "valid": "2026-12-19T21:00:00+00:00",
+    "label": "Kickoff \u22121:00",
+    "image": "games/401873125/f003.gif",
+    "at_stadium": {
+     "temp_f": 39,
+     "wind_mph": 4,
+     "wind_dir": "NW",
+     "gust_mph": 9,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 4,
+    "valid": "2026-12-19T22:00:00+00:00",
+    "label": "Kickoff",
+    "image": "games/401873125/f004.gif",
+    "at_stadium": {
+     "temp_f": 38,
+     "wind_mph": 3,
+     "wind_dir": "W",
+     "gust_mph": 9,
+     "precip": "None",
+     "refc_dbz": -5
+    }
+   },
+   {
+    "fhr": 5,
+    "valid": "2026-12-19T23:00:00+00:00",
+    "label": "Kickoff +1:00",
+    "image": "games/401873125/f005.gif",
+    "at_stadium": {
+     "temp_f": 37,
+     "wind_mph": 5,
+     "wind_dir": "WNW",
+     "gust_mph": 7,
+     "precip": "None",
+     "refc_dbz": -4
+    }
+   },
+   {
+    "fhr": 6,
+    "valid": "2026-12-20T00:00:00+00:00",
+    "label": "Kickoff +2:00",
+    "image": "games/401873125/f006.gif",
+    "at_stadium": {
+     "temp_f": 37,
+     "wind_mph": 6,
+     "wind_dir": "NW",
+     "gust_mph": 13,
+     "precip": "None",
+     "refc_dbz": -6
+    }
+   },
+   {
+    "fhr": 7,
+    "valid": "2026-12-20T01:00:00+00:00",
+    "label": "Kickoff +3:00",
+    "image": "games/401873125/f007.gif",
+    "at_stadium": {
+     "temp_f": 36,
+     "wind_mph": 5,
+     "wind_dir": "NW",
+     "gust_mph": 12,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 8,
+    "valid": "2026-12-20T02:00:00+00:00",
+    "label": "Kickoff +4:00",
+    "image": "games/401873125/f008.gif",
+    "at_stadium": {
+     "temp_f": 33,
+     "wind_mph": 5,
+     "wind_dir": "NNW",
+     "gust_mph": 8,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   }
+  ]
  }
 ]
