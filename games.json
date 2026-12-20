@@ -794,5 +794,852 @@
     }
    }
   ]
+ },
+ {
+  "id": "401873127",
+  "name": "ATL @ WSH",
+  "away": "ATL",
+  "home": "WSH",
+  "week": 15,
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "venue": "Northwest Stadium",
+  "city": "Landover, MD",
+  "lat": 38.9076,
+  "lon": -76.8645,
+  "roof": "open",
+  "tz": "America/New_York",
+  "status": "forecast",
+  "message": "",
+  "cycle": {
+   "init": "2026-12-20T12:00:00+00:00",
+   "final": true,
+   "last_allowed": "2026-12-20T12:00:00+00:00"
+  },
+  "frames": [
+   {
+    "fhr": 4,
+    "valid": "2026-12-20T16:00:00+00:00",
+    "label": "Kickoff \u22122:00",
+    "image": "games/401873127/f004.gif",
+    "at_stadium": {
+     "temp_f": 37,
+     "wind_mph": 8,
+     "wind_dir": "WSW",
+     "gust_mph": 15,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 5,
+    "valid": "2026-12-20T17:00:00+00:00",
+    "label": "Kickoff \u22121:00",
+    "image": "games/401873127/f005.gif",
+    "at_stadium": {
+     "temp_f": 40,
+     "wind_mph": 8,
+     "wind_dir": "WSW",
+     "gust_mph": 14,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 6,
+    "valid": "2026-12-20T18:00:00+00:00",
+    "label": "Kickoff",
+    "image": "games/401873127/f006.gif",
+    "at_stadium": {
+     "temp_f": 42,
+     "wind_mph": 7,
+     "wind_dir": "WSW",
+     "gust_mph": 13,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 7,
+    "valid": "2026-12-20T19:00:00+00:00",
+    "label": "Kickoff +1:00",
+    "image": "games/401873127/f007.gif",
+    "at_stadium": {
+     "temp_f": 44,
+     "wind_mph": 8,
+     "wind_dir": "WSW",
+     "gust_mph": 15,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 8,
+    "valid": "2026-12-20T20:00:00+00:00",
+    "label": "Kickoff +2:00",
+    "image": "games/401873127/f008.gif",
+    "at_stadium": {
+     "temp_f": 45,
+     "wind_mph": 6,
+     "wind_dir": "WSW",
+     "gust_mph": 14,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 9,
+    "valid": "2026-12-20T21:00:00+00:00",
+    "label": "Kickoff +3:00",
+    "image": "games/401873127/f009.gif",
+    "at_stadium": {
+     "temp_f": 43,
+     "wind_mph": 5,
+     "wind_dir": "SW",
+     "gust_mph": 11,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 10,
+    "valid": "2026-12-20T22:00:00+00:00",
+    "label": "Kickoff +4:00",
+    "image": "games/401873127/f010.gif",
+    "at_stadium": {
+     "temp_f": 40,
+     "wind_mph": 5,
+     "wind_dir": "S",
+     "gust_mph": 8,
+     "precip": "None",
+     "refc_dbz": -15
+    }
+   }
+  ]
+ },
+ {
+  "id": "401873128",
+  "name": "BAL @ PIT",
+  "away": "BAL",
+  "home": "PIT",
+  "week": 15,
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "venue": "Acrisure Stadium",
+  "city": "Pittsburgh, PA",
+  "lat": 40.4468,
+  "lon": -80.0158,
+  "roof": "open",
+  "tz": "America/New_York",
+  "status": "forecast",
+  "message": "",
+  "cycle": {
+   "init": "2026-12-20T12:00:00+00:00",
+   "final": true,
+   "last_allowed": "2026-12-20T12:00:00+00:00"
+  },
+  "frames": [
+   {
+    "fhr": 4,
+    "valid": "2026-12-20T16:00:00+00:00",
+    "label": "Kickoff \u22122:00",
+    "image": "games/401873128/f004.gif",
+    "at_stadium": {
+     "temp_f": 38,
+     "wind_mph": 9,
+     "wind_dir": "SW",
+     "gust_mph": 19,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 5,
+    "valid": "2026-12-20T17:00:00+00:00",
+    "label": "Kickoff \u22121:00",
+    "image": "games/401873128/f005.gif",
+    "at_stadium": {
+     "temp_f": 40,
+     "wind_mph": 9,
+     "wind_dir": "SW",
+     "gust_mph": 17,
+     "precip": "None",
+     "refc_dbz": -16
+    }
+   },
+   {
+    "fhr": 6,
+    "valid": "2026-12-20T18:00:00+00:00",
+    "label": "Kickoff",
+    "image": "games/401873128/f006.gif",
+    "at_stadium": {
+     "temp_f": 42,
+     "wind_mph": 9,
+     "wind_dir": "WSW",
+     "gust_mph": 19,
+     "precip": "None",
+     "refc_dbz": -11
+    }
+   },
+   {
+    "fhr": 7,
+    "valid": "2026-12-20T19:00:00+00:00",
+    "label": "Kickoff +1:00",
+    "image": "games/401873128/f007.gif",
+    "at_stadium": {
+     "temp_f": 43,
+     "wind_mph": 9,
+     "wind_dir": "SW",
+     "gust_mph": 20,
+     "precip": "None",
+     "refc_dbz": -9
+    }
+   },
+   {
+    "fhr": 8,
+    "valid": "2026-12-20T20:00:00+00:00",
+    "label": "Kickoff +2:00",
+    "image": "games/401873128/f008.gif",
+    "at_stadium": {
+     "temp_f": 44,
+     "wind_mph": 10,
+     "wind_dir": "SW",
+     "gust_mph": 22,
+     "precip": "None",
+     "refc_dbz": -10
+    }
+   },
+   {
+    "fhr": 9,
+    "valid": "2026-12-20T21:00:00+00:00",
+    "label": "Kickoff +3:00",
+    "image": "games/401873128/f009.gif",
+    "at_stadium": {
+     "temp_f": 42,
+     "wind_mph": 9,
+     "wind_dir": "SW",
+     "gust_mph": 22,
+     "precip": "None",
+     "refc_dbz": -15
+    }
+   },
+   {
+    "fhr": 10,
+    "valid": "2026-12-20T22:00:00+00:00",
+    "label": "Kickoff +4:00",
+    "image": "games/401873128/f010.gif",
+    "at_stadium": {
+     "temp_f": 40,
+     "wind_mph": 6,
+     "wind_dir": "SW",
+     "gust_mph": 12,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "401873129",
+  "name": "CIN @ CAR",
+  "away": "CIN",
+  "home": "CAR",
+  "week": 15,
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "venue": "Bank of America Stadium",
+  "city": "Charlotte, NC",
+  "lat": 35.2258,
+  "lon": -80.8528,
+  "roof": "open",
+  "tz": "America/New_York",
+  "status": "forecast",
+  "message": "",
+  "cycle": {
+   "init": "2026-12-20T12:00:00+00:00",
+   "final": true,
+   "last_allowed": "2026-12-20T12:00:00+00:00"
+  },
+  "frames": [
+   {
+    "fhr": 4,
+    "valid": "2026-12-20T16:00:00+00:00",
+    "label": "Kickoff \u22122:00",
+    "image": "games/401873129/f004.gif",
+    "at_stadium": {
+     "temp_f": 40,
+     "wind_mph": 5,
+     "wind_dir": "WSW",
+     "gust_mph": 9,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 5,
+    "valid": "2026-12-20T17:00:00+00:00",
+    "label": "Kickoff \u22121:00",
+    "image": "games/401873129/f005.gif",
+    "at_stadium": {
+     "temp_f": 43,
+     "wind_mph": 7,
+     "wind_dir": "SW",
+     "gust_mph": 10,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 6,
+    "valid": "2026-12-20T18:00:00+00:00",
+    "label": "Kickoff",
+    "image": "games/401873129/f006.gif",
+    "at_stadium": {
+     "temp_f": 47,
+     "wind_mph": 7,
+     "wind_dir": "SW",
+     "gust_mph": 11,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 7,
+    "valid": "2026-12-20T19:00:00+00:00",
+    "label": "Kickoff +1:00",
+    "image": "games/401873129/f007.gif",
+    "at_stadium": {
+     "temp_f": 48,
+     "wind_mph": 7,
+     "wind_dir": "WSW",
+     "gust_mph": 10,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 8,
+    "valid": "2026-12-20T20:00:00+00:00",
+    "label": "Kickoff +2:00",
+    "image": "games/401873129/f008.gif",
+    "at_stadium": {
+     "temp_f": 49,
+     "wind_mph": 6,
+     "wind_dir": "SW",
+     "gust_mph": 11,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 9,
+    "valid": "2026-12-20T21:00:00+00:00",
+    "label": "Kickoff +3:00",
+    "image": "games/401873129/f009.gif",
+    "at_stadium": {
+     "temp_f": 49,
+     "wind_mph": 5,
+     "wind_dir": "SSW",
+     "gust_mph": 11,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 10,
+    "valid": "2026-12-20T22:00:00+00:00",
+    "label": "Kickoff +4:00",
+    "image": "games/401873129/f010.gif",
+    "at_stadium": {
+     "temp_f": 45,
+     "wind_mph": 5,
+     "wind_dir": "SSW",
+     "gust_mph": 9,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "401873130",
+  "name": "CLE @ NYG",
+  "away": "CLE",
+  "home": "NYG",
+  "week": 15,
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "venue": "MetLife Stadium",
+  "city": "East Rutherford, NJ",
+  "lat": 40.8135,
+  "lon": -74.0745,
+  "roof": "open",
+  "tz": "America/New_York",
+  "status": "forecast",
+  "message": "",
+  "cycle": {
+   "init": "2026-12-20T12:00:00+00:00",
+   "final": true,
+   "last_allowed": "2026-12-20T12:00:00+00:00"
+  },
+  "frames": [
+   {
+    "fhr": 4,
+    "valid": "2026-12-20T16:00:00+00:00",
+    "label": "Kickoff \u22122:00",
+    "image": "games/401873130/f004.gif",
+    "at_stadium": {
+     "temp_f": 36,
+     "wind_mph": 8,
+     "wind_dir": "WSW",
+     "gust_mph": 18,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 5,
+    "valid": "2026-12-20T17:00:00+00:00",
+    "label": "Kickoff \u22121:00",
+    "image": "games/401873130/f005.gif",
+    "at_stadium": {
+     "temp_f": 37,
+     "wind_mph": 9,
+     "wind_dir": "W",
+     "gust_mph": 19,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 6,
+    "valid": "2026-12-20T18:00:00+00:00",
+    "label": "Kickoff",
+    "image": "games/401873130/f006.gif",
+    "at_stadium": {
+     "temp_f": 39,
+     "wind_mph": 10,
+     "wind_dir": "WSW",
+     "gust_mph": 17,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 7,
+    "valid": "2026-12-20T19:00:00+00:00",
+    "label": "Kickoff +1:00",
+    "image": "games/401873130/f007.gif",
+    "at_stadium": {
+     "temp_f": 41,
+     "wind_mph": 8,
+     "wind_dir": "W",
+     "gust_mph": 15,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 8,
+    "valid": "2026-12-20T20:00:00+00:00",
+    "label": "Kickoff +2:00",
+    "image": "games/401873130/f008.gif",
+    "at_stadium": {
+     "temp_f": 41,
+     "wind_mph": 8,
+     "wind_dir": "WSW",
+     "gust_mph": 14,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 9,
+    "valid": "2026-12-20T21:00:00+00:00",
+    "label": "Kickoff +3:00",
+    "image": "games/401873130/f009.gif",
+    "at_stadium": {
+     "temp_f": 40,
+     "wind_mph": 6,
+     "wind_dir": "WSW",
+     "gust_mph": 12,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 10,
+    "valid": "2026-12-20T22:00:00+00:00",
+    "label": "Kickoff +4:00",
+    "image": "games/401873130/f010.gif",
+    "at_stadium": {
+     "temp_f": 36,
+     "wind_mph": 6,
+     "wind_dir": "SW",
+     "gust_mph": 11,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "401873131",
+  "name": "IND @ TEN",
+  "away": "IND",
+  "home": "TEN",
+  "week": 15,
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "venue": "Nissan Stadium",
+  "city": "Nashville, TN",
+  "lat": 36.1665,
+  "lon": -86.7713,
+  "roof": "open",
+  "tz": "America/Chicago",
+  "status": "forecast",
+  "message": "",
+  "cycle": {
+   "init": "2026-12-20T12:00:00+00:00",
+   "final": true,
+   "last_allowed": "2026-12-20T12:00:00+00:00"
+  },
+  "frames": [
+   {
+    "fhr": 4,
+    "valid": "2026-12-20T16:00:00+00:00",
+    "label": "Kickoff \u22122:00",
+    "image": "games/401873131/f004.gif",
+    "at_stadium": {
+     "temp_f": 44,
+     "wind_mph": 7,
+     "wind_dir": "SW",
+     "gust_mph": 15,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 5,
+    "valid": "2026-12-20T17:00:00+00:00",
+    "label": "Kickoff \u22121:00",
+    "image": "games/401873131/f005.gif",
+    "at_stadium": {
+     "temp_f": 48,
+     "wind_mph": 8,
+     "wind_dir": "SW",
+     "gust_mph": 16,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 6,
+    "valid": "2026-12-20T18:00:00+00:00",
+    "label": "Kickoff",
+    "image": "games/401873131/f006.gif",
+    "at_stadium": {
+     "temp_f": 51,
+     "wind_mph": 9,
+     "wind_dir": "SW",
+     "gust_mph": 16,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 7,
+    "valid": "2026-12-20T19:00:00+00:00",
+    "label": "Kickoff +1:00",
+    "image": "games/401873131/f007.gif",
+    "at_stadium": {
+     "temp_f": 53,
+     "wind_mph": 9,
+     "wind_dir": "SW",
+     "gust_mph": 16,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 8,
+    "valid": "2026-12-20T20:00:00+00:00",
+    "label": "Kickoff +2:00",
+    "image": "games/401873131/f008.gif",
+    "at_stadium": {
+     "temp_f": 54,
+     "wind_mph": 8,
+     "wind_dir": "SSW",
+     "gust_mph": 13,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 9,
+    "valid": "2026-12-20T21:00:00+00:00",
+    "label": "Kickoff +3:00",
+    "image": "games/401873131/f009.gif",
+    "at_stadium": {
+     "temp_f": 53,
+     "wind_mph": 10,
+     "wind_dir": "SSW",
+     "gust_mph": 16,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 10,
+    "valid": "2026-12-20T22:00:00+00:00",
+    "label": "Kickoff +4:00",
+    "image": "games/401873131/f010.gif",
+    "at_stadium": {
+     "temp_f": 52,
+     "wind_mph": 8,
+     "wind_dir": "SSW",
+     "gust_mph": 17,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "401873133",
+  "name": "MIA @ GB",
+  "away": "MIA",
+  "home": "GB",
+  "week": 15,
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "venue": "Lambeau Field",
+  "city": "Green Bay, WI",
+  "lat": 44.5013,
+  "lon": -88.0622,
+  "roof": "open",
+  "tz": "America/Chicago",
+  "status": "forecast",
+  "message": "",
+  "cycle": {
+   "init": "2026-12-20T12:00:00+00:00",
+   "final": true,
+   "last_allowed": "2026-12-20T12:00:00+00:00"
+  },
+  "frames": [
+   {
+    "fhr": 4,
+    "valid": "2026-12-20T16:00:00+00:00",
+    "label": "Kickoff \u22122:00",
+    "image": "games/401873133/f004.gif",
+    "at_stadium": {
+     "temp_f": 39,
+     "wind_mph": 11,
+     "wind_dir": "SW",
+     "gust_mph": 22,
+     "precip": "None",
+     "refc_dbz": 10
+    }
+   },
+   {
+    "fhr": 5,
+    "valid": "2026-12-20T17:00:00+00:00",
+    "label": "Kickoff \u22121:00",
+    "image": "games/401873133/f005.gif",
+    "at_stadium": {
+     "temp_f": 42,
+     "wind_mph": 13,
+     "wind_dir": "SW",
+     "gust_mph": 28,
+     "precip": "None",
+     "refc_dbz": 12
+    }
+   },
+   {
+    "fhr": 6,
+    "valid": "2026-12-20T18:00:00+00:00",
+    "label": "Kickoff",
+    "image": "games/401873133/f006.gif",
+    "at_stadium": {
+     "temp_f": 42,
+     "wind_mph": 11,
+     "wind_dir": "WSW",
+     "gust_mph": 22,
+     "precip": "Rain",
+     "refc_dbz": 24
+    }
+   },
+   {
+    "fhr": 7,
+    "valid": "2026-12-20T19:00:00+00:00",
+    "label": "Kickoff +1:00",
+    "image": "games/401873133/f007.gif",
+    "at_stadium": {
+     "temp_f": 40,
+     "wind_mph": 9,
+     "wind_dir": "W",
+     "gust_mph": 23,
+     "precip": "Rain",
+     "refc_dbz": 18
+    }
+   },
+   {
+    "fhr": 8,
+    "valid": "2026-12-20T20:00:00+00:00",
+    "label": "Kickoff +2:00",
+    "image": "games/401873133/f008.gif",
+    "at_stadium": {
+     "temp_f": 41,
+     "wind_mph": 10,
+     "wind_dir": "WSW",
+     "gust_mph": 20,
+     "precip": "None",
+     "refc_dbz": 13
+    }
+   },
+   {
+    "fhr": 9,
+    "valid": "2026-12-20T21:00:00+00:00",
+    "label": "Kickoff +3:00",
+    "image": "games/401873133/f009.gif",
+    "at_stadium": {
+     "temp_f": 41,
+     "wind_mph": 10,
+     "wind_dir": "W",
+     "gust_mph": 22,
+     "precip": "None",
+     "refc_dbz": 7
+    }
+   },
+   {
+    "fhr": 10,
+    "valid": "2026-12-20T22:00:00+00:00",
+    "label": "Kickoff +4:00",
+    "image": "games/401873133/f010.gif",
+    "at_stadium": {
+     "temp_f": 40,
+     "wind_mph": 9,
+     "wind_dir": "WSW",
+     "gust_mph": 21,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   }
+  ]
+ },
+ {
+  "id": "401873134",
+  "name": "NO @ TB",
+  "away": "NO",
+  "home": "TB",
+  "week": 15,
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "venue": "Raymond James Stadium",
+  "city": "Tampa, FL",
+  "lat": 27.9759,
+  "lon": -82.5033,
+  "roof": "open",
+  "tz": "America/New_York",
+  "status": "forecast",
+  "message": "",
+  "cycle": {
+   "init": "2026-12-20T12:00:00+00:00",
+   "final": true,
+   "last_allowed": "2026-12-20T12:00:00+00:00"
+  },
+  "frames": [
+   {
+    "fhr": 4,
+    "valid": "2026-12-20T16:00:00+00:00",
+    "label": "Kickoff \u22122:00",
+    "image": "games/401873134/f004.gif",
+    "at_stadium": {
+     "temp_f": 59,
+     "wind_mph": 8,
+     "wind_dir": "NNE",
+     "gust_mph": 11,
+     "precip": "None",
+     "refc_dbz": -16
+    }
+   },
+   {
+    "fhr": 5,
+    "valid": "2026-12-20T17:00:00+00:00",
+    "label": "Kickoff \u22121:00",
+    "image": "games/401873134/f005.gif",
+    "at_stadium": {
+     "temp_f": 62,
+     "wind_mph": 9,
+     "wind_dir": "NE",
+     "gust_mph": 12,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 6,
+    "valid": "2026-12-20T18:00:00+00:00",
+    "label": "Kickoff",
+    "image": "games/401873134/f006.gif",
+    "at_stadium": {
+     "temp_f": 64,
+     "wind_mph": 8,
+     "wind_dir": "NE",
+     "gust_mph": 11,
+     "precip": "None",
+     "refc_dbz": -16
+    }
+   },
+   {
+    "fhr": 7,
+    "valid": "2026-12-20T19:00:00+00:00",
+    "label": "Kickoff +1:00",
+    "image": "games/401873134/f007.gif",
+    "at_stadium": {
+     "temp_f": 65,
+     "wind_mph": 8,
+     "wind_dir": "NE",
+     "gust_mph": 10,
+     "precip": "None",
+     "refc_dbz": -13
+    }
+   },
+   {
+    "fhr": 8,
+    "valid": "2026-12-20T20:00:00+00:00",
+    "label": "Kickoff +2:00",
+    "image": "games/401873134/f008.gif",
+    "at_stadium": {
+     "temp_f": 65,
+     "wind_mph": 7,
+     "wind_dir": "ENE",
+     "gust_mph": 11,
+     "precip": "None",
+     "refc_dbz": -17
+    }
+   },
+   {
+    "fhr": 9,
+    "valid": "2026-12-20T21:00:00+00:00",
+    "label": "Kickoff +3:00",
+    "image": "games/401873134/f009.gif",
+    "at_stadium": {
+     "temp_f": 65,
+     "wind_mph": 9,
+     "wind_dir": "E",
+     "gust_mph": 12,
+     "precip": "None",
+     "refc_dbz": -18
+    }
+   },
+   {
+    "fhr": 10,
+    "valid": "2026-12-20T22:00:00+00:00",
+    "label": "Kickoff +4:00",
+    "image": "games/401873134/f010.gif",
+    "at_stadium": {
+     "temp_f": 64,
+     "wind_mph": 8,
+     "wind_dir": "E",
+     "gust_mph": 13,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   }
+  ]
  }
 ]
