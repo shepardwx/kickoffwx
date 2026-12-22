@@ -1641,5 +1641,140 @@
     }
    }
   ]
+ },
+ {
+  "id": "401873139",
+  "name": "NE @ KC",
+  "away": "NE",
+  "home": "KC",
+  "week": 15,
+  "kickoff": "2026-12-22T01:15:00+00:00",
+  "venue": "GEHA Field at Arrowhead Stadium",
+  "city": "Kansas City, MO",
+  "lat": 39.0489,
+  "lon": -94.4839,
+  "roof": "open",
+  "tz": "America/Chicago",
+  "status": "forecast",
+  "message": "",
+  "cycle": {
+   "init": "2026-12-21T21:00:00+00:00",
+   "final": true,
+   "last_allowed": "2026-12-21T21:00:00+00:00"
+  },
+  "frames": [
+   {
+    "fhr": 2,
+    "valid": "2026-12-21T23:00:00+00:00",
+    "label": "Kickoff \u22122:15",
+    "image": "games/401873139/f002.gif",
+    "at_stadium": {
+     "temp_f": 55,
+     "wind_mph": 17,
+     "wind_dir": "S",
+     "gust_mph": 37,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 3,
+    "valid": "2026-12-22T00:00:00+00:00",
+    "label": "Kickoff \u22121:15",
+    "image": "games/401873139/f003.gif",
+    "at_stadium": {
+     "temp_f": 55,
+     "wind_mph": 18,
+     "wind_dir": "S",
+     "gust_mph": 36,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 4,
+    "valid": "2026-12-22T01:00:00+00:00",
+    "label": "Kickoff \u22120:15",
+    "image": "games/401873139/f004.gif",
+    "at_stadium": {
+     "temp_f": 54,
+     "wind_mph": 21,
+     "wind_dir": "S",
+     "gust_mph": 44,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 5,
+    "valid": "2026-12-22T02:00:00+00:00",
+    "label": "Kickoff +0:45",
+    "image": "games/401873139/f005.gif",
+    "at_stadium": {
+     "temp_f": 55,
+     "wind_mph": 21,
+     "wind_dir": "S",
+     "gust_mph": 42,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 6,
+    "valid": "2026-12-22T03:00:00+00:00",
+    "label": "Kickoff +1:45",
+    "image": "games/401873139/f006.gif",
+    "at_stadium": {
+     "temp_f": 55,
+     "wind_mph": 19,
+     "wind_dir": "S",
+     "gust_mph": 38,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 7,
+    "valid": "2026-12-22T04:00:00+00:00",
+    "label": "Kickoff +2:45",
+    "image": "games/401873139/f007.gif",
+    "at_stadium": {
+     "temp_f": 57,
+     "wind_mph": 20,
+     "wind_dir": "SSW",
+     "gust_mph": 43,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 8,
+    "valid": "2026-12-22T05:00:00+00:00",
+    "label": "Kickoff +3:45",
+    "image": "games/401873139/f008.gif",
+    "at_stadium": {
+     "temp_f": 59,
+     "wind_mph": 20,
+     "wind_dir": "SSW",
+     "gust_mph": 46,
+     "precip": "None",
+     "refc_dbz": -18
+    }
+   },
+   {
+    "fhr": 9,
+    "valid": "2026-12-22T06:00:00+00:00",
+    "label": "Kickoff +4:45",
+    "image": "games/401873139/f009.gif",
+    "at_stadium": {
+     "temp_f": 59,
+     "wind_mph": 22,
+     "wind_dir": "SSW",
+     "gust_mph": 48,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   }
+  ]
  }
 ]
