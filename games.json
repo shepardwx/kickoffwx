@@ -2167,5 +2167,140 @@
     }
    }
   ]
+ },
+ {
+  "id": "401873143",
+  "name": "LAR @ SEA",
+  "away": "LAR",
+  "home": "SEA",
+  "week": 16,
+  "kickoff": "2026-12-26T01:15:00+00:00",
+  "venue": "Lumen Field",
+  "city": "Seattle, WA",
+  "lat": 47.5952,
+  "lon": -122.3316,
+  "roof": "open",
+  "tz": "America/Los_Angeles",
+  "status": "forecast",
+  "message": "",
+  "cycle": {
+   "init": "2026-12-25T21:00:00+00:00",
+   "final": true,
+   "last_allowed": "2026-12-25T21:00:00+00:00"
+  },
+  "frames": [
+   {
+    "fhr": 2,
+    "valid": "2026-12-25T23:00:00+00:00",
+    "label": "Kickoff \u22122:15",
+    "image": "games/401873143/f002.gif",
+    "at_stadium": {
+     "temp_f": 47,
+     "wind_mph": 11,
+     "wind_dir": "SSW",
+     "gust_mph": 22,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 3,
+    "valid": "2026-12-26T00:00:00+00:00",
+    "label": "Kickoff \u22121:15",
+    "image": "games/401873143/f003.gif",
+    "at_stadium": {
+     "temp_f": 45,
+     "wind_mph": 7,
+     "wind_dir": "S",
+     "gust_mph": 15,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 4,
+    "valid": "2026-12-26T01:00:00+00:00",
+    "label": "Kickoff \u22120:15",
+    "image": "games/401873143/f004.gif",
+    "at_stadium": {
+     "temp_f": 43,
+     "wind_mph": 6,
+     "wind_dir": "SSE",
+     "gust_mph": 11,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 5,
+    "valid": "2026-12-26T02:00:00+00:00",
+    "label": "Kickoff +0:45",
+    "image": "games/401873143/f005.gif",
+    "at_stadium": {
+     "temp_f": 42,
+     "wind_mph": 4,
+     "wind_dir": "S",
+     "gust_mph": 10,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 6,
+    "valid": "2026-12-26T03:00:00+00:00",
+    "label": "Kickoff +1:45",
+    "image": "games/401873143/f006.gif",
+    "at_stadium": {
+     "temp_f": 40,
+     "wind_mph": 5,
+     "wind_dir": "SE",
+     "gust_mph": 9,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 7,
+    "valid": "2026-12-26T04:00:00+00:00",
+    "label": "Kickoff +2:45",
+    "image": "games/401873143/f007.gif",
+    "at_stadium": {
+     "temp_f": 39,
+     "wind_mph": 3,
+     "wind_dir": "ESE",
+     "gust_mph": 6,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 8,
+    "valid": "2026-12-26T05:00:00+00:00",
+    "label": "Kickoff +3:45",
+    "image": "games/401873143/f008.gif",
+    "at_stadium": {
+     "temp_f": 38,
+     "wind_mph": 5,
+     "wind_dir": "E",
+     "gust_mph": 7,
+     "precip": "None",
+     "refc_dbz": -20
+    }
+   },
+   {
+    "fhr": 9,
+    "valid": "2026-12-26T06:00:00+00:00",
+    "label": "Kickoff +4:45",
+    "image": "games/401873143/f009.gif",
+    "at_stadium": {
+     "temp_f": 38,
+     "wind_mph": 6,
+     "wind_dir": "ESE",
+     "gust_mph": 8,
+     "precip": "None",
+     "refc_dbz": -8
+    }
+   }
+  ]
  }
 ]
